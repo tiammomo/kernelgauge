@@ -1,5 +1,7 @@
 # KernelGauge · 计算设备基准测试
 
+**[用户使用指南](docs/USER_GUIDE.md)** · [对比一次和三十二次迭代](docs/USER_GUIDE.md#对比一次和三十二次迭代) · [常见问题](docs/USER_GUIDE.md#常见问题排查)
+
 在 CPU 上运行基准测试，按需比较 CUDA 的计算耗时与数据传输开销。
 
 ![KernelGauge 界面](docs/preview.png)
